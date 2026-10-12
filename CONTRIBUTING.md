@@ -20,7 +20,7 @@ Ran the ViT model and got it to drive a lap flawlessly? Trained something on you
 want to compare notes? Fixed something in your fork and want to show it off, or just talk
 through an idea before building it? We'd genuinely like to hear about it -- find us at:
 
-**Discord: [https://discord.gg/NVXx4QD5S](https://discord.gg/NVXx4QD5S)**
+**Discord: [https://discord.gg/NVXx4QD5S](https://discord.gg/Drd7QbfzTE)**
 **Email: [miniautonomous@gmail.com](mailto:miniautonomous@gmail.com)**
 
 <br>

@@ -266,7 +266,7 @@ For example: `taskkill /PID 25056 /f`.
 ---
 # Contributing
 Fork it, experiment with it, extend it -- that's exactly the intent of this repository. For questions, ideas, or to show 
-off what you built with it, reach out on [Discord](https://discord.gg/NVXx4QD5S) to share with the community, or reach out
+off what you built with it, reach out on [Discord](https://discord.gg/Drd7QbfzTE) to share with the community, or reach out
 to us authors at [email](mailto:miniautonomous@gmail.com). PRs are accepted here once we have enough time to review, 
 (nothing merges to `main` without a review from Jose or Francois), though forking and reaching out is our preferred way 
 for people to engage. See [CONTRIBUTING.md](CONTRIBUTING.md) for more.
