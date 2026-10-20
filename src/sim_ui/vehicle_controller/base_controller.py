@@ -3,7 +3,7 @@
         Base class of all the vehicle controller classes.
 
     Author:
-        Francois Charette, Ph.D. & Jose Solomon, Ph.D.
+        François Charette & José Solomon
 
     MiniAutonomous®
 """

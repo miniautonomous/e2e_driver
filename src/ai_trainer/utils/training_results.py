@@ -3,7 +3,7 @@
         Utility to plot results of a simulation run
 
     Author:
-        Francois Charette, Ph.D. & Jose Solomon, Ph.D.
+        François Charette & José Solomon
 
     MiniAutonomous®
 """

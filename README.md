@@ -1,7 +1,7 @@
 # Deep Learning in the Visual Domain
-This is the accompanying repository to the book _"Deep Learning in the Visual Domain: Backpropagation in Theory, Code & 
-Practice for Convolutional Networks and Vision Transformers"_ <!-- TODO: add purchase link once the book is on sale --> ,
-by Jose Solomon and Francois Charette. It is the companion source code to Chapter 6: an end-to-end 
+This is the accompanying repository to the book [_"Deep Learning in the Visual Domain: Backpropagation in Theory, Code & 
+Practice for Convolutional Networks and Vision Transformers"_](https://www.wiley.com/en-us/shop/general-introductory-electrical-electronics-engineering/deep-learning-in-the-visual-domain-backpropagation-in-theory-code-and-practice-for-convolutional-networks-and-vision-transformers-p-9781394427918),
+by José Solomon and François Charette. It is the companion source code to Chapter 6: an end-to-end 
 GUI built on top of the [CARLA](https://carla.org/) urban driving simulator, used to record training data, train 
 several neural network architectures, and drive the simulated vehicle autonomously using the trained model's inference.
 

@@ -5,7 +5,7 @@
         validation data sets that can be accessed at specified batch sizes.
 
     Authors:
-        Francois Charette, Ph.D. & Jose Solomon, Ph.D.
+        François Charette & José Solomon
 
     MiniAutonomous®
 """

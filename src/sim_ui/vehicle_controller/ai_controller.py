@@ -3,7 +3,7 @@
         Artificial Intelligence (i.e., DNN inference) controller class.
 
     Author:
-        Francois Charette, Ph.D. & Jose Solomon, Ph.D.
+        François Charette & José Solomon
 
     MiniAutonomous®
 """
