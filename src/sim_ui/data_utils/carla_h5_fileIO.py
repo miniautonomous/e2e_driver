@@ -8,7 +8,7 @@
         3) Save an edited file to a NEW file.
 
     Author:
-        Francois Charette, Ph.D. & Jose Solomon, Ph.D.
+        François Charette & José Solomon
 
     MiniAutonomous®
 """

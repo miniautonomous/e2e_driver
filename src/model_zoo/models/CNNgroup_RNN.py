@@ -4,7 +4,7 @@
         of RNN layers.
 
     Authors:
-        Francois Charette, Ph.D. & Jose Solomon, Ph.D.
+        François Charette & José Solomon
 
     MiniAutonomous®
 """

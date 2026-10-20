@@ -3,7 +3,7 @@
         Manages the training of a network.
 
     Author:
-        Francois Charette, Ph.D. & Jose Solomon, Ph.D.
+        François Charette & José Solomon
 
     MiniAutonomous®
 """

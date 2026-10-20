@@ -3,7 +3,7 @@
       Miscellaneous numeric utilities used in various parts of the code.
 
     Author:
-        Francois Charette, Ph.D. & Jose Solomon, Ph.D.
+        François Charette & José Solomon
 
     MiniAutonomous®
 """
