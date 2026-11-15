@@ -709,6 +709,7 @@ class CarlaControlsViewer(CarlaAPI, CarlaWindow):
             re.sub(" ", ",", re.sub("[^0-9, -]", "", s)))
 
 
+# We begin at the end
 if __name__ == "__main__":
     # Start the QT engine
     app = QApplication(sys.argv)
