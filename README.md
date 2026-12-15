@@ -161,8 +161,8 @@ MiniAutonomous shared Google Drive, where the data that was used to train our <i
 robust driving checkpoint model ready to use when launching from Spawn Coordinate 4 (more on that in 
 [Simulator Spawn Points](#simulator-spawn-points)):
 
-* **Training data** (`.hdf5` recordings from the CARLA Client GUI's recording feature): `Training_Data` folder
-* **Trained model checkpoints** (`.pth` files, ready to load in AI mode): `Trained_Models` folder
+* **Training data** (`.hdf5` recordings from the CARLA Client GUI's recording feature): [Training Data](https://drive.google.com/drive/folders/1XFoXMAQuLFlwnJDsKHQ9kDi5atrzH4-Z?usp=sharing)
+* **Trained model checkpoints** (`.pth` files, ready to load in AI mode): [Trained Models](https://drive.google.com/drive/folders/1RP5IA58EYbt7KYPRxVBcIJAxjru5PXzP?usp=sharing)
 
 Please note that if you drop a checkpoint from `Trained_Models` into `src/model_zoo/`, it'll show up in the AI-mode file 
 picker. Please see [Running the Tests](#running-the-tests) for how to run a sanity check that the model is nominally 
